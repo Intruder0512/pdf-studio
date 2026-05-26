@@ -1,0 +1,81 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+*.cover
+.hypothesis/
+
+# ── Credentials & secrets — NEVER commit these ────────────────
+backend/.env
+backend/.env.*
+*.env
+.env.local
+.env.production
+.env.*.local
+
+# ── Runtime data — generated, not source ──────────────────────
+backend/cache/
+backend/fonts/
+uploads/
+
+# ── Node / React ──────────────────────────────────────────────
+node_modules/
+frontend/build/
+frontend/.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn/cache
+.yarn/unplugged
+.pnp.*
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Editors ───────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.orig
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Test / coverage ───────────────────────────────────────────
+.coverage
+htmlcov/
+.pytest_cache/
+test-results/
+playwright-report/
+
+# ── Misc ──────────────────────────────────────────────────────
+*.tar.gz
+*.zip
+*.bak
